@@ -1,6 +1,6 @@
 # Backend Architecture
 
-**Status:** Draft — awaiting owner review
+**Status:** Approved by owner 2026-12-05
 **Date:** 2026-12-05
 **Scope:** Milestones 1 and 2 (specifications 01, 02, 03). Later modules follow the
 same rules and are added to this document with their specifications.

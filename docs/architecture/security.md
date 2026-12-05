@@ -1,6 +1,6 @@
 # Security Architecture
 
-**Status:** Draft — awaiting owner review
+**Status:** Approved by owner 2026-12-05
 **Date:** 2026-12-05
 **Related:** [Constitution §6](../constitution.md) · [Authentication](authentication.md) ·
 [Multi-tenancy](multi-tenancy.md) · [Backend](backend-architecture.md)

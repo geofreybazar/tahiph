@@ -1,6 +1,7 @@
 # ADR-0002: Tenant isolation by a scoped Prisma client plus Row-Level Security
 
-**Status:** Proposed — awaiting owner approval
+**Status:** Accepted
+**Decided by:** Owner
 **Date:** 2026-12-05
 **Decision-log entry:** D-04
 

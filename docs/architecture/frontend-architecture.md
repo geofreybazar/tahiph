@@ -1,6 +1,6 @@
 # Frontend Architecture
 
-**Status:** Draft — awaiting owner review
+**Status:** Approved by owner 2026-12-05
 **Date:** 2026-12-05
 **Scope:** The Vite app (`frontend/`: tenant portal and platform admin) for Milestones 1
 and 2, and the design system shared with the storefront. The storefront app

@@ -1,6 +1,6 @@
 # Database Architecture
 
-**Status:** Draft — awaiting owner review
+**Status:** Approved by owner 2026-12-05
 **Date:** 2026-12-05
 **Scope:** Milestones 1 and 2. Tables for later features are added with their
 specifications.

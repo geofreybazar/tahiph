@@ -1,6 +1,7 @@
 # ADR-0003: One repository with npm workspaces and shared Zod contracts
 
-**Status:** Proposed — awaiting owner approval
+**Status:** Accepted
+**Decided by:** Owner
 **Date:** 2026-12-05
 **Decision-log entries:** D-02, D-24
 

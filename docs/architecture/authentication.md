@@ -1,6 +1,6 @@
 # Authentication and Authorization Architecture
 
-**Status:** Draft — awaiting owner review
+**Status:** Approved by owner 2026-12-05
 **Date:** 2026-12-05
 **Implements:** [Specification 03](../../specs/03-authentication/spec.md)
 **Related:** [Security](security.md) · [Multi-tenancy](multi-tenancy.md) ·
