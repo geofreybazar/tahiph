@@ -51,7 +51,9 @@ A request for tenant-owned data with no resolved tenant fails. It never falls ba
 Services reach tenant-owned data only through a data-access layer that adds the tenant
 condition to every read, update, and delete, and sets the tenant on every create.
 Feature code does not write the tenant filter by hand each time; forgetting it should be
-impossible, not merely unlikely. The exact mechanism with Prisma is chosen in Phase 4.
+impossible, not merely unlikely. The mechanism is a tenant-scoped Prisma client
+([ADR-0002](../adr/0002-tenant-isolation-with-scoped-client-and-rls.md),
+[Backend §5](backend-architecture.md)).
 
 **Layer 2 — lookups by ID include the tenant (required).**
 A record is fetched by its ID *and* the tenant. Another tenant's ID returns "not found",
@@ -61,10 +63,11 @@ the same as an ID that does not exist. This is the protection against IDOR.
 Request DTOs never accept a tenant identifier or an owner field for tenant-owned
 records. The server sets them.
 
-**Layer 4 — Row-Level Security in PostgreSQL (open, D-04).**
+**Layer 4 — Row-Level Security in PostgreSQL (proposed in ADR-0002, D-04).**
 The database itself refuses rows of another tenant, so a bug in Layer 1 returns nothing
-instead of leaking. It adds work around transactions and connection pooling. Proposed:
-decide by a short technical trial in Phase 4.
+instead of leaking. It adds work around transactions and connection pooling. It is
+enabled from the first tenant-owned table and must pass the proof tests listed in
+ADR-0002 before features rely on it.
 
 **Layer 5 — tests (required).**
 Every tenant-owned endpoint has an isolation test: tenant A's user tries to list, read,

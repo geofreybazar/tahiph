@@ -192,7 +192,8 @@ booking on the storefront, automated SaaS billing, and analytics follow the MVP.
 
 ### D-04 — PostgreSQL Row-Level Security
 
-**Status:** Open
+**Status:** Approved 2026-12-05 — option B from the first tenant-owned table
+([ADR-0002](adr/0002-tenant-isolation-with-scoped-client-and-rls.md)).
 
 | Option | Trade-off |
 |---|---|
@@ -240,7 +241,9 @@ is a second person operating the platform.
 
 ### D-24 — Redis and BullMQ timing
 
-**Status:** Open
+**Status:** Proposed 2026-12-05 in
+[ADR-0003](adr/0003-repository-layout-and-shared-contracts.md): a simple scheduler now,
+Redis and BullMQ with the first feature that needs queues. Approved 2026-12-05.
 
 **Recommendation:** Not in the foundation. Add them with the first feature that needs
 scheduled or retried work, most likely appointment reminders.
@@ -300,3 +303,6 @@ scheduled or retried work, most likely appointment reminders.
 | 2026-12-05 | D-09 | Hardcoded plans now; PayMongo billing later | — |
 | 2026-12-05 | D-10 | No customer login in the MVP | — |
 | 2026-12-05 | D-14 | MVP scope and milestone order as in the PRD | — |
+| 2026-12-05 | D-05, D-18 | Membership model, one tenant per user in the MVP; Super Admin only | — |
+| 2026-12-05 | D-04 | Scoped Prisma client plus Row-Level Security | [ADR-0002](adr/0002-tenant-isolation-with-scoped-client-and-rls.md) |
+| 2026-12-05 | D-24 | npm workspaces, shared Zod contracts, scheduler before BullMQ | [ADR-0003](adr/0003-repository-layout-and-shared-contracts.md) |

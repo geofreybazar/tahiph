@@ -140,7 +140,15 @@ it never edits balances directly.
 
 Provider choice is open (D-13).
 
-## 9. Not decided here
+## 9. Detailed documents
 
-Row-Level Security (D-04), storage (D-11), email (D-12), hosting (D-13), background jobs timing (D-24).
-Each approved choice becomes an ADR in `docs/adr/`.
+[Backend](backend-architecture.md) · [Frontend](frontend-architecture.md) ·
+[Database](database-architecture.md) · [Multi-tenancy](multi-tenancy.md) ·
+[Authentication](authentication.md) · [Security](security.md) ·
+[API conventions](api-conventions.md) · [ADRs](../adr/)
+
+## 10. Not decided here
+
+File storage provider (D-11), email provider (D-12), and hosting (D-13). None blocks the
+start of Milestone 1: development uses a local database, a local mail catcher, and local
+file storage behind the same modules.

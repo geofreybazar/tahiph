@@ -19,8 +19,7 @@ tracked in the decision log. Feature specifications are written and approved one
 | [docs/constitution.md](docs/constitution.md) | The governing engineering rules: principles, stack, standards, workflow, Definition of Done |
 | [specs/00-product/PRD.md](specs/00-product/PRD.md) | Product requirements: vision, personas, journeys, scope, MVP, roadmap |
 | [docs/decision-log.md](docs/decision-log.md) | Open decisions, assumptions, and risks, each with a recommendation |
-| [docs/architecture/system-overview.md](docs/architecture/system-overview.md) | Proposed system architecture |
-| [docs/architecture/multi-tenancy.md](docs/architecture/multi-tenancy.md) | Proposed tenant isolation strategy |
+| [docs/architecture/](docs/architecture/) | Architecture: system overview, multi-tenancy, backend, frontend, database, authentication, security, API conventions (approved 2026-12-05) |
 | [docs/adr/](docs/adr/) | Architecture Decision Records |
 | [specs/01-platform-admin/spec.md](specs/01-platform-admin/spec.md) | Feature specification: platform administration and subscriptions, MVP (approved 2026-12-05) |
 | [specs/03-authentication/spec.md](specs/03-authentication/spec.md) | Feature specification: authentication and authorization (approved 2026-12-05) |
