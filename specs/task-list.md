@@ -15,8 +15,8 @@ Status values: `todo` · `in progress` · `in review` · `done`.
 
 | ID | Task | Spec | Size | Depends on | Status |
 |---|---|---|---|---|---|
-| T001 | Workspaces and tooling | — | M | — | in review |
-| T002 | Continuous integration | — | S | T001 | todo |
+| T001 | Workspaces and tooling | — | M | — | done |
+| T002 | Continuous integration | — | S | T001 | in review |
 | T003 | Local environment | — | S | T001 | todo |
 | T004 | API skeleton | — | M | T001, T003 | todo |
 | T005 | Database base and isolation proof | ADR-0002 | L | T004 | todo |
