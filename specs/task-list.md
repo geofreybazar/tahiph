@@ -1,6 +1,6 @@
 # Task List — Milestones 1 and 2
 
-**Status:** Draft — awaiting owner review
+**Status:** Approved by owner 2026-12-05
 **Date:** 2026-12-05
 **Plan:** [implementation-plan.md](implementation-plan.md)
 

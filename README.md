@@ -21,8 +21,8 @@ tracked in the decision log. Feature specifications are written and approved one
 | [docs/decision-log.md](docs/decision-log.md) | Open decisions, assumptions, and risks, each with a recommendation |
 | [docs/architecture/](docs/architecture/) | Architecture: system overview, multi-tenancy, backend, frontend, database, authentication, security, API conventions (approved 2026-12-05) |
 | [docs/adr/](docs/adr/) | Architecture Decision Records |
-| [specs/implementation-plan.md](specs/implementation-plan.md) | Implementation plan for Milestones 1 and 2 (draft, awaiting review) |
-| [specs/task-list.md](specs/task-list.md) | Task list T001–T048 (draft, awaiting review) |
+| [specs/implementation-plan.md](specs/implementation-plan.md) | Implementation plan for Milestones 1 and 2 (approved 2026-12-05) |
+| [specs/task-list.md](specs/task-list.md) | Task list T001–T048 with status (approved 2026-12-05) |
 | [specs/01-platform-admin/spec.md](specs/01-platform-admin/spec.md) | Feature specification: platform administration and subscriptions, MVP (approved 2026-12-05) |
 | [specs/03-authentication/spec.md](specs/03-authentication/spec.md) | Feature specification: authentication and authorization (approved 2026-12-05) |
 | [specs/02-tenant-onboarding/spec.md](specs/02-tenant-onboarding/spec.md) | Feature specification: tenant registration and onboarding (approved 2026-12-05) |

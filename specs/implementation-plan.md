@@ -1,6 +1,6 @@
 # Implementation Plan — Milestones 1 and 2
 
-**Status:** Draft — awaiting owner review
+**Status:** Approved by owner 2026-12-05
 **Date:** 2026-12-05
 **Covers:** [Specification 03 Authentication](03-authentication/spec.md) ·
 [Specification 02 Onboarding](02-tenant-onboarding/spec.md) ·
