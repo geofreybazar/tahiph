@@ -22,3 +22,7 @@ test('refuses a page below 1 and a page size above the maximum', () => {
   );
   assert.equal(paginationQuerySchema.safeParse({ page: 'abc' }).success, false);
 });
+
+test('refuses an unknown parameter', () => {
+  assert.equal(paginationQuerySchema.safeParse({ page: '1', surprise: 'x' }).success, false);
+});

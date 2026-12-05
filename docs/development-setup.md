@@ -52,9 +52,10 @@ Run from the repository root.
 |---|---|
 | `npm run format:check` | Checks formatting (`npm run format` fixes it) |
 | `npm run lint` | Lints all code |
-| `npm run build` | Builds every workspace |
+| `npm run build` | Builds every workspace. Run it before `lint`, `typecheck`, and `test`: the backend uses the built `packages/contracts`. |
 | `npm run typecheck` | Type-checks every workspace |
 | `npm test` | Runs every workspace's tests |
+| `npm run start:dev -w @tahiph/backend` | Starts the API on http://localhost:3000 and restarts it on changes. Check: http://localhost:3000/api/v1/health |
 | `docker compose up -d` | Starts the local services |
 | `docker compose stop` | Stops them and keeps the data |
 
@@ -76,7 +77,7 @@ This is for your own machine only. Staging and production databases are never re
 | Folder | What | Since |
 |---|---|---|
 | `packages/contracts` | Zod schemas and types shared by all apps | T001 |
-| `backend` | NestJS API | T004 (only `.env.example` until then) |
+| `backend` | NestJS API (ES modules, tested with Vitest and Supertest) | T004 |
 | `frontend` | Vite app: tenant portal and platform admin | T017 |
 
 ## 6. Working on a task

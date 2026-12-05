@@ -47,12 +47,12 @@ jobs:
       - name: Format check
         run: npm run format:check
 
-      - name: Lint
-        run: npm run lint
-
-      # Built first so workspaces that import @tahiph/contracts can resolve its types.
+      # Built before lint and type check: both need the types of @tahiph/contracts.
       - name: Build
         run: npm run build
+
+      - name: Lint
+        run: npm run lint
 
       - name: Type check
         run: npm run typecheck

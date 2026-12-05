@@ -65,7 +65,7 @@ Changing any item requires an approved Architecture Decision Record (ADR).
 | Files | Cloudinary or S3-compatible object storage (D-11) |
 | Payments | PayMongo, only after the payment specifications are approved (D-08) |
 | Frontend tests | Vitest, React Testing Library |
-| Backend tests | Jest, Supertest, PostgreSQL test database |
+| Backend tests | Vitest, Supertest, PostgreSQL test database ([ADR-0004](adr/0004-backend-on-esm-with-vitest.md)) |
 
 ## 4. Architectural constraints
 
@@ -407,3 +407,4 @@ A task is done when all of these are true:
 |---|---|---|
 | 2026-12-05 | First version | Owner |
 | 2026-12-05 | Storefront on Next.js (ADR-0001) | Owner |
+| 2026-12-05 | Backend on ES modules, tested with Vitest instead of Jest (ADR-0004) | Owner |

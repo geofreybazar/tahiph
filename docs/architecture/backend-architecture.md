@@ -178,8 +178,8 @@ delayed work — expected with appointment reminders (D-24).
 
 | Kind | Tool | What |
 |---|---|---|
-| Unit | Jest | Services with pure rules: dates and periods, plan limits, slug rules, token rotation logic |
-| Integration / API | Jest + Supertest against a real PostgreSQL (Docker locally, a service container in CI) | Every endpoint: success, validation, authentication, permission, tenant isolation, error format |
+| Unit | Vitest | Services with pure rules: dates and periods, plan limits, slug rules, token rotation logic |
+| Integration / API | Vitest + Supertest against a real PostgreSQL (Docker locally, a service container in CI) | Every endpoint: success, validation, authentication, permission, tenant isolation, error format |
 | Database | Same setup | Constraints, Row-Level Security policies, migrations apply cleanly from empty |
 
 - No mocked database for API tests; isolation cannot be proven against a mock.
@@ -190,7 +190,7 @@ delayed work — expected with appointment reminders (D-24).
 
 ## 12. Dependencies to approve
 
-Beyond NestJS, Prisma, and Jest/Supertest from the brief, the plan will ask approval for:
+Beyond NestJS, Prisma, and the test tools (Vitest and Supertest, [ADR-0004](../adr/0004-backend-on-esm-with-vitest.md)), the plan will ask approval for:
 an Argon2 library, a rate-limiting module, a security-headers middleware, a cookie
 parser, the NestJS scheduling module, Zod, an image library (type, dimensions, metadata
 stripping), and the SDKs of the chosen mail and storage providers. Exact packages and
