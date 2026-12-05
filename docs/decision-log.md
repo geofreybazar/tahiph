@@ -153,8 +153,8 @@ is a clear business reason and legal advice.
 **Status:** Approved 2026-12-05 — **plans are hardcoded for now; billing will move to
 PayMongo later.** (My reading of the owner's reply "for now hard coded but it will
 eventually be paymongo", which I applied to both D-08 and D-09.) On 2026-12-05 the owner asked for **three plans** and left their contents to TahiPh's
-engineering partner; they are defined in specification 01 §7. Prices there are
-suggestions the owner can change at any time.
+engineering partner; they are defined in specification 01 §7 (Starter ₱499, Studio ₱999, Atelier ₱1,999 per
+month) and were approved with that specification on 2026-12-05.
 
 **Questions for the owner:** What plans and prices? What separates plans (staff seats,
 storage, number of orders, storefront features)? Monthly, yearly, or both?
