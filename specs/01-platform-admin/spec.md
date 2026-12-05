@@ -1,6 +1,6 @@
 # Feature Specification 01 — Platform Administration and Subscriptions (MVP)
 
-**Status:** Draft — awaiting owner review
+**Status:** Approved by owner 2026-12-05
 **Date:** 2026-12-05
 **Milestone:** M2 Onboarding and platform basics
 **Governed by:** [Constitution](../../docs/constitution.md) ·
@@ -9,8 +9,8 @@
 [Specification 03 Authentication](../03-authentication/spec.md) ·
 [Specification 02 Onboarding](../02-tenant-onboarding/spec.md)
 
-Values marked **(proposed)** are my suggestions. They are listed in
-[§20 Open questions](#20-open-questions) for the owner to confirm or change.
+Values marked **(proposed)** or **(suggested)** were approved by the owner on 2026-12-05
+(see [§20](#20-open-questions)).
 
 ---
 
@@ -503,6 +503,9 @@ money input, usage bar, plan card, toast, alert, skeleton, empty state, notice b
 - Exporting the audit log.
 
 ## 20. Open questions
+
+All proposals below, including the plan prices and limits, were approved by the owner on
+2026-12-05. None remain open.
 
 | ID | Question | Proposal |
 |---|---|---|
