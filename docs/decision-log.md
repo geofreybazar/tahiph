@@ -306,3 +306,13 @@ scheduled or retried work, most likely appointment reminders.
 | 2026-12-05 | D-05, D-18 | Membership model, one tenant per user in the MVP; Super Admin only | — |
 | 2026-12-05 | D-04 | Scoped Prisma client plus Row-Level Security | [ADR-0002](adr/0002-tenant-isolation-with-scoped-client-and-rls.md) |
 | 2026-12-05 | D-24 | npm workspaces, shared Zod contracts, scheduler before BullMQ | [ADR-0003](adr/0003-repository-layout-and-shared-contracts.md) |
+
+---
+
+## 6. Notes from implementation
+
+| Date | Task | Note |
+|---|---|---|
+| 2026-12-05 | T001 | TypeScript pinned to 6.0.3; version 7.0 is not yet supported by `typescript-eslint` or `ts-jest`. |
+| 2026-12-05 | T001 | `packages/contracts` is built to ES modules with `tsc` and tested with Node's built-in test runner, so it needs no test library of its own. |
+| 2026-12-05 | T001 | Prettier does not format Markdown; the documents' tables and diagrams are hand-formatted. |

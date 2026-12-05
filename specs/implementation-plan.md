@@ -85,7 +85,7 @@ confirms they work together; a pin is recorded if one does not.
 | Package | Version | Note |
 |---|---|---|
 | Node.js | 24 (LTS line) | Satisfies Prisma 7, NestJS 12, and Vite 8 engine ranges |
-| TypeScript | 7.0 | **To confirm in T001.** A new major version; if NestJS, Prisma, or the test tools do not yet support it, pin the latest 5.x/6.x release and record why. |
+| TypeScript | **6.0.3** | **Pinned in T001.** TypeScript 7.0 is not yet supported by the lint tooling (`typescript-eslint` 8.74 accepts versions below 6.1) or by `ts-jest` (below 7). Revisit when both support 7. |
 | NestJS | 12.6 | |
 | Prisma | **7.10.1** | **Pinned.** The registry's `latest` tag currently points at a release candidate (8.0.0-rc.40). A release candidate is not used; the pin is revisited when 8.0 is stable. |
 | PostgreSQL | 17 or the version the chosen host offers (D-13) | Local Docker image matches production once hosting is chosen |
@@ -191,7 +191,7 @@ Summarized from the architecture documents; each task names its own tests.
 | Risk | Response |
 |---|---|
 | Row-Level Security with Prisma does not behave as ADR-0002 expects | T005 is the fifth task and proves it before any feature depends on it; work stops if it fails |
-| Recent major versions (TypeScript 7, NestJS 12, Vite 8, Zod 4, React Router 8) differ from older examples | Versions confirmed in T001; documentation checked per task |
+| Recent major versions (NestJS 12, Vite 8, Zod 4, React Router 8) differ from older examples | TypeScript pinned to 6.0 in T001; documentation checked per task |
 | The design sheet takes several rounds | T018 is early and blocks only page work; backend tasks continue |
 | Tasks grow beyond their scope | A task that needs unlisted files or requirements is split, and the list is updated first |
 | Solo review: the owner is the only reviewer | CI is the safety net; each pull request stays small and lists what to check |
