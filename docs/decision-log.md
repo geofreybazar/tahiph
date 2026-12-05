@@ -87,10 +87,10 @@ interface assumes one tenant per user and has no tenant switcher.
 
 ### D-06 — Tenant lifecycle and approval
 
-**Status:** Partly approved 2026-12-05 — **free trial of 1 month.** Option C (storefront
-public only after platform approval) is carried forward as the working proposal; the
-owner did not object but did not confirm it in words. Confirm in the onboarding
-specification, along with what happens when the trial ends.
+**Status:** Approved 2026-12-05 — **free trial of 1 month.** Option C (storefront
+public only after platform approval) was confirmed with the onboarding specification
+(Q-ONB-04). The trial is 30 days from email verification (Q-ONB-02). What happens when
+the trial ends is in specification 01.
 
 | Option | Trade-off |
 |---|---|
@@ -152,8 +152,9 @@ is a clear business reason and legal advice.
 
 **Status:** Approved 2026-12-05 — **plans are hardcoded for now; billing will move to
 PayMongo later.** (My reading of the owner's reply "for now hard coded but it will
-eventually be paymongo", which I applied to both D-08 and D-09.) Still open: the actual
-plan names, prices, and limits.
+eventually be paymongo", which I applied to both D-08 and D-09.) On 2026-12-05 the owner asked for **three plans** and left their contents to TahiPh's
+engineering partner; they are defined in specification 01 §7. Prices there are
+suggestions the owner can change at any time.
 
 **Questions for the owner:** What plans and prices? What separates plans (staff seats,
 storage, number of orders, storefront features)? Monthly, yearly, or both?
