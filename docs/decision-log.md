@@ -79,7 +79,7 @@ old address redirecting for a period.)
 
 ### D-05 — Can one user belong to more than one tenant?
 
-**Status:** Open
+**Status:** Approved 2026-12-05 with the authentication specification (Q-AUTH-07).
 
 **Recommendation:** Model it from the start (a membership links a user to a tenant with
 a role), because adding it later means reworking authentication. In the MVP the
@@ -232,7 +232,7 @@ Is a staging environment wanted from the start? (Recommendation: yes.)
 
 ### D-18 — Platform roles
 
-**Status:** Open
+**Status:** Approved 2026-12-05 with the authentication specification (Q-AUTH-08).
 
 **Recommendation:** Super Admin only in the MVP. Add Platform Administrator when there
 is a second person operating the platform.
