@@ -85,7 +85,7 @@ confirms they work together; a pin is recorded if one does not.
 | Package | Version | Note |
 |---|---|---|
 | Node.js | 24 (LTS line) | Satisfies Prisma 7, NestJS 12, and Vite 8 engine ranges |
-| TypeScript | **6.0.3** | **Pinned in T001.** TypeScript 7.0 is not yet supported by the lint tooling (`typescript-eslint` 8.74 accepts versions below 6.1) or by `ts-jest` (below 7). Revisit when both support 7. |
+| TypeScript | **6.0.3** | **Pinned in T001.** TypeScript 7.0 is not yet supported by the lint tooling (`typescript-eslint` 8.74 accepts versions below 6.1). Revisit when it supports 7. |
 | NestJS | 12.6 | |
 | Prisma | **7.10.1** | **Pinned.** The registry's `latest` tag currently points at a release candidate (8.0.0-rc.40). A release candidate is not used; the pin is revisited when 8.0 is stable. |
 | PostgreSQL | 17 or the version the chosen host offers (D-13) | Local Docker image matches production once hosting is chosen |
@@ -99,7 +99,7 @@ confirms they work together; a pin is recorded if one does not.
 | React Hook Form / resolvers | 7.92 / 7.0 | |
 | Axios | 1.22 | |
 | Lucide React | 1.88 | |
-| Jest / Supertest | 30.5 / 7.3 | Backend |
+| Vitest / Supertest | 5.1 / 7.3 | Backend ([ADR-0004](../docs/adr/0004-backend-on-esm-with-vitest.md); replaces Jest) |
 | Vitest / React Testing Library | 5.1 / 16.3 | Frontend |
 
 Each library's setup is checked against its current documentation in the task that
