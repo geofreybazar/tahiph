@@ -1,6 +1,6 @@
 # Feature Specification 02 — Tenant Registration and Onboarding
 
-**Status:** Draft — awaiting owner review
+**Status:** Approved by owner 2026-12-05
 **Date:** 2026-12-05
 **Milestone:** M2 Onboarding and platform basics
 **Governed by:** [Constitution](../../docs/constitution.md) ·
@@ -8,8 +8,8 @@
 [Decision log](../../docs/decision-log.md) ·
 [Specification 03 Authentication](../03-authentication/spec.md)
 
-Values marked **(proposed)** are my suggestions. They are listed in
-[§20 Open questions](#20-open-questions) for the owner to confirm or change.
+Values marked **(proposed)** were suggestions; the owner approved them all on 2026-12-05
+(see [§20](#20-open-questions)).
 
 ---
 
@@ -514,6 +514,10 @@ settings layout.
 - Importing clients or other data.
 
 ## 20. Open questions
+
+All proposals below were approved by the owner on 2026-12-05. For Q-ONB-03 the owner
+asked for three plans, defined by TahiPh; plans and the end of the trial are specified in
+[specification 01](../01-platform-admin/spec.md).
 
 | ID | Question | Proposal |
 |---|---|---|
