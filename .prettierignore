@@ -1,0 +1,7 @@
+node_modules
+dist
+build
+coverage
+package-lock.json
+# Documents are hand-formatted (tables, diagrams)
+*.md
