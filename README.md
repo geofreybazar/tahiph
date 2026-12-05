@@ -22,6 +22,7 @@ tracked in the decision log. Feature specifications are written and approved one
 | [docs/architecture/system-overview.md](docs/architecture/system-overview.md) | Proposed system architecture |
 | [docs/architecture/multi-tenancy.md](docs/architecture/multi-tenancy.md) | Proposed tenant isolation strategy |
 | [docs/adr/](docs/adr/) | Architecture Decision Records |
+| [specs/01-platform-admin/spec.md](specs/01-platform-admin/spec.md) | Feature specification: platform administration and subscriptions, MVP (draft, awaiting review) |
 | [specs/03-authentication/spec.md](specs/03-authentication/spec.md) | Feature specification: authentication and authorization (approved 2026-12-05) |
 | [specs/02-tenant-onboarding/spec.md](specs/02-tenant-onboarding/spec.md) | Feature specification: tenant registration and onboarding (approved 2026-12-05) |
 
