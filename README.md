@@ -18,6 +18,7 @@ tracked in the decision log. Feature specifications are written and approved one
 |---|---|
 | [docs/constitution.md](docs/constitution.md) | The governing engineering rules: principles, stack, standards, workflow, Definition of Done |
 | [specs/00-product/PRD.md](specs/00-product/PRD.md) | Product requirements: vision, personas, journeys, scope, MVP, roadmap |
+| [docs/development-setup.md](docs/development-setup.md) | How to run the project on your machine |
 | [docs/decision-log.md](docs/decision-log.md) | Open decisions, assumptions, and risks, each with a recommendation |
 | [docs/architecture/](docs/architecture/) | Architecture: system overview, multi-tenancy, backend, frontend, database, authentication, security, API conventions (approved 2026-12-05) |
 | [docs/adr/](docs/adr/) | Architecture Decision Records |
